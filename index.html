@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>오늘 할 일</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="header">
+        <h1 class="title">오늘 할 일</h1>
+      </header>
+      <main class="main">
+        <ul
+          id="todo-list"
+          class="todo-list"
+          aria-live="polite"
+          aria-label="오늘 집중 할 일 목록"
+        ></ul>
+        <form id="todo-form" class="todo-form" novalidate>
+          <label for="todo-input" class="label">새 할 일</label>
+          <input
+            type="text"
+            id="todo-input"
+            name="todo"
+            autocomplete="off"
+            placeholder="+ 할 일을 입력하세요"
+          />
+        </form>
+      </main>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
